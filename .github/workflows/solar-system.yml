@@ -42,14 +42,14 @@ jobs:
         steps:
           - uses: actions/checkout@v4
 
-          - uses: actions/setup-node
+          - uses: actions/setup-node@v4
             with:
               node-version: 18
 
           - name: Install Dependencies
             run: npm install
 
-          - continue-on-error: true
+          - continue-on-error: trues
             run: npm run coverage
 
           - uses: actions/upload-artifact@v4
